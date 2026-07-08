@@ -1,0 +1,15 @@
+﻿# Backend
+backend/vendor/
+backend/.env
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Models (large binary files)
+frontend/public/models/*.glb
+
+# OS
+.DS_Store
+Thumbs.db
